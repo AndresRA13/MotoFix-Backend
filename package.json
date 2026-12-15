@@ -1,0 +1,34 @@
+{
+  "name": "motofix-backend",
+  "version": "1.0.0",
+  "description": "MotoFix Pro - Backend API (Node.js + Express + MySQL + Knex)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "start:prod": "npx knex migrate:latest && node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "node --test tests/*.test.js",
+    "db:ensure": "node scripts/ensureDb.js",
+    "migrate": "node scripts/ensureDb.js && npx knex migrate:latest",
+    "migrate:prod": "npx knex migrate:latest",
+    "migrate:rollback": "npx knex migrate:rollback",
+    "migrate:status": "npx knex migrate:status",
+    "migrate:make": "npx knex migrate:make",
+    "seed": "npx knex seed:run",
+    "db:setup": "npm run migrate && npm run seed"
+  },
+  "author": "ArkTech",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "knex": "^3.3.0",
+    "mysql2": "^3.26.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
