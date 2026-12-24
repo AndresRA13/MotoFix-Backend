@@ -61,7 +61,7 @@ router.post('/import', requireRoles('admin'), async (req, res, next) => {
       if (body.settings) {
         await trx('settings').insert({
           id: 1,
-          name: body.settings.name || 'MotoFix Pro - Taller & Repuestos',
+          name: body.settings.name || 'NexStore - Taller & Repuestos',
           nit: body.settings.nit || '',
           phone: body.settings.phone || '',
           address: body.settings.address || '',

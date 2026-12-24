@@ -8,7 +8,7 @@ router.get('/branding', async (_req, res, next) => {
   try {
     const row = await db('settings').where({ id: 1 }).first();
     res.json({
-      name: row?.name || 'MotoFix Pro - Taller & Repuestos',
+      name: row?.name || 'NexStore - Taller & Repuestos',
       logoUrl: row?.logo_url || ''
     });
   } catch (err) {

@@ -32,7 +32,7 @@ router.put('/', requireRoles('admin'), async (req, res, next) => {
   try {
     const existing = await db('settings').where({ id: 1 }).first();
     const payload = {
-      name: req.body.name ?? existing?.name ?? 'MotoFix Pro - Taller & Repuestos',
+      name: req.body.name ?? existing?.name ?? 'NexStore - Taller & Repuestos',
       nit: req.body.nit ?? existing?.nit ?? '',
       phone: req.body.phone ?? existing?.phone ?? '',
       address: req.body.address ?? existing?.address ?? '',
@@ -86,7 +86,7 @@ router.post('/logo', requireRoles('admin'), async (req, res, next) => {
     } else {
       await db('settings').insert({
         id: 1,
-        name: 'MotoFix Pro - Taller & Repuestos',
+        name: 'NexStore - Taller & Repuestos',
         currency: '$',
         logo_url: logoUrl,
         updated_at: new Date()

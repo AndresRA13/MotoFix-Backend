@@ -2,12 +2,12 @@ const bcrypt = require('bcryptjs');
 
 const DEFAULT_SETTINGS = {
   id: 1,
-  name: 'MotoFix Pro - Taller & Repuestos',
+  name: 'NexStore - Taller & Repuestos',
   nit: '900.854.120-4',
   phone: '+57 300 456 7890',
   address: 'Av. Principal #45-12, Sector Taller',
   currency: '$',
-  invoice_footer: '¡Gracias por confiar en MotoFix Pro! Garantía de 30 días en mano de obra.',
+  invoice_footer: '¡Gracias por confiar en NexStore! Garantía de 30 días en mano de obra.',
   logo_url: ''
 };
 
